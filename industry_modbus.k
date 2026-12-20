@@ -1,7 +1,7 @@
 namespace industry_modbus;
 
 import std;
-import .internal.core;
+import .internal.industry_modbus_core;
 
 struct RegisterFrame {
     ok:        bool = false,
@@ -35,7 +35,7 @@ fn decode_registers(pdu: const u8[:]) -> RegisterFrame {
         return RegisterFrame { ok: false, rc: 3, .. };
     }
     let cnt = bc / 2;
-    let r0 = core::be_u16(pdu, 3);
-    let r1 = if cnt >= 2 { core::be_u16(pdu, 5) } else { 0 };
+    let r0 = industry_modbus_core::be_u16(pdu, 3);
+    let r1 = if cnt >= 2 { industry_modbus_core::be_u16(pdu, 5) } else { 0 };
     return RegisterFrame { ok: true, rc: 0, unit_id: uid, func_code: fc, reg_count: cnt, reg0: r0, reg1: r1 };
 }

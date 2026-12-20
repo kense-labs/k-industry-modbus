@@ -1,4 +1,4 @@
-namespace core;
+namespace industry_modbus_core;
 
 import std;
 
