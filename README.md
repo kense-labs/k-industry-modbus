@@ -1,6 +1,6 @@
 # k-industry-modbus
 
-K1841 · 寄存器数据映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1841 · 寄存器数据映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Modbus RTU/TCP 保持与输入寄存器帧解码（功能码 3/4），校验字节数与寄存器数一致性并解包大端 16 位寄存器值。
 
@@ -11,7 +11,7 @@ Modbus RTU/TCP 保持与输入寄存器帧解码（功能码 3/4），校验字�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_modbus;`：
 
 ```sh
-k add kense-labs/k-industry-modbus --version "^0.1.0"
+k add kense-labs/k-industry-modbus --version "^0.1.1"
 k lock
 k audit
 ```
